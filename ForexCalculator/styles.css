@@ -198,6 +198,14 @@ input[type="number"]:focus {
 }
 
 /* ── Risk Type Toggle (same style as mode switch) ── */
+.toggle-container {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: #f3f4f6;
+  padding: 13px 16px;
+  border-radius: 12px;
+}
 .risk-switch-wrapper {
     background: #f3f4f6;
     padding: 13px 16px;
